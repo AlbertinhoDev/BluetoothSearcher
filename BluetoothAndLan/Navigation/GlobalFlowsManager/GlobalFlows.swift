@@ -1,0 +1,3 @@
+enum GlobalFlows {
+    case main
+}
